@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-11-30 16:26 UTC",
+  "updated_at": "2026-12-01 23:22 UTC",
   "universe_size": 179,
   "threshold_pct": 2.0,
   "surges": [],
-  "drops": []
+  "drops": [
+    {
+      "symbol": "MDB",
+      "regular_close": 336.0,
+      "ext_price": 304.0,
+      "ah_pct": -9.52,
+      "name": "MongoDB, Inc."
+    },
+    {
+      "symbol": "MRVL",
+      "regular_close": 153.67,
+      "ext_price": 144.32,
+      "ah_pct": -6.08,
+      "name": "Marvell Technology, Inc."
+    },
+    {
+      "symbol": "HD",
+      "regular_close": 355.28,
+      "ext_price": 335.79,
+      "ah_pct": -5.49,
+      "name": "Home Depot, Inc. (The)"
+    },
+    {
+      "symbol": "CIEN",
+      "regular_close": 296.11,
+      "ext_price": 289.01,
+      "ah_pct": -2.4,
+      "name": "Ciena Corporation"
+    },
+    {
+      "symbol": "STX",
+      "regular_close": 593.65,
+      "ext_price": 581.59,
+      "ah_pct": -2.03,
+      "name": "Seagate Technology Holdings PLC"
+    }
+  ]
 }
