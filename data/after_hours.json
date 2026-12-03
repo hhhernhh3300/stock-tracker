@@ -1,43 +1,51 @@
 {
-  "updated_at": "2026-12-01 23:22 UTC",
+  "updated_at": "2026-12-03 04:31 UTC",
   "universe_size": 179,
   "threshold_pct": 2.0,
-  "surges": [],
+  "surges": [
+    {
+      "symbol": "SNOW",
+      "regular_close": 298.75,
+      "ext_price": 320.6,
+      "ah_pct": 7.32,
+      "name": "Snowflake Inc."
+    },
+    {
+      "symbol": "DG",
+      "regular_close": 133.32,
+      "ext_price": 136.0,
+      "ah_pct": 2.01,
+      "name": "Dollar General Corporation"
+    }
+  ],
   "drops": [
     {
-      "symbol": "MDB",
-      "regular_close": 336.0,
-      "ext_price": 304.0,
-      "ah_pct": -9.52,
-      "name": "MongoDB, Inc."
+      "symbol": "CRM",
+      "regular_close": 192.37,
+      "ext_price": 171.79,
+      "ah_pct": -10.7,
+      "name": "Salesforce, Inc."
     },
     {
-      "symbol": "MRVL",
-      "regular_close": 153.67,
-      "ext_price": 144.32,
-      "ah_pct": -6.08,
-      "name": "Marvell Technology, Inc."
+      "symbol": "TLN",
+      "regular_close": 385.77,
+      "ext_price": 375.0,
+      "ah_pct": -2.79,
+      "name": "Talen Energy Corporation"
     },
     {
-      "symbol": "HD",
-      "regular_close": 355.28,
-      "ext_price": 335.79,
-      "ah_pct": -5.49,
-      "name": "Home Depot, Inc. (The)"
+      "symbol": "WDAY",
+      "regular_close": 176.15,
+      "ext_price": 171.53,
+      "ah_pct": -2.62,
+      "name": "Workday, Inc."
     },
     {
-      "symbol": "CIEN",
-      "regular_close": 296.11,
-      "ext_price": 289.01,
-      "ah_pct": -2.4,
-      "name": "Ciena Corporation"
-    },
-    {
-      "symbol": "STX",
-      "regular_close": 593.65,
-      "ext_price": 581.59,
-      "ah_pct": -2.03,
-      "name": "Seagate Technology Holdings PLC"
+      "symbol": "NOW",
+      "regular_close": 90.04,
+      "ext_price": 88.07,
+      "ah_pct": -2.19,
+      "name": "ServiceNow, Inc."
     }
   ]
 }
