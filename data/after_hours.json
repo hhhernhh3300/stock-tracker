@@ -1,37 +1,7 @@
 {
-  "updated_at": "2026-12-04 05:40 UTC",
+  "updated_at": "2026-12-07 16:33 UTC",
   "universe_size": 179,
   "threshold_pct": 2.0,
-  "surges": [
-    {
-      "symbol": "STX",
-      "regular_close": 581.69,
-      "ext_price": 596.04,
-      "ah_pct": 2.47,
-      "name": "Seagate Technology Holdings PLC"
-    },
-    {
-      "symbol": "MU",
-      "regular_close": 761.1,
-      "ext_price": 776.76,
-      "ah_pct": 2.06,
-      "name": "Micron Technology, Inc."
-    },
-    {
-      "symbol": "BLOK",
-      "regular_close": 46.2,
-      "ext_price": 47.14,
-      "ah_pct": 2.03,
-      "name": "Amplify Blockchain Technology E"
-    }
-  ],
-  "drops": [
-    {
-      "symbol": "LNT",
-      "regular_close": 73.86,
-      "ext_price": 70.23,
-      "ah_pct": -4.91,
-      "name": "Alliant Energy Corporation"
-    }
-  ]
+  "surges": [],
+  "drops": []
 }
