@@ -39,21 +39,38 @@ function newYorkClock(date) {
   return { weekday: parts.weekday, hhmm: `${parts.hour}:${parts.minute}` }
 }
 
+// What a failed dispatch usually means, so the log says what to fix.
+const HINTS = {
+  401: 'GH_DISPATCH is invalid or expired: make a new token and run `npx wrangler secret put GH_DISPATCH`',
+  403: 'GH_DISPATCH lacks "Actions: Read and write" on this repo',
+  404: 'GH_DISPATCH cannot see this repo or workflow (add the repo to the token)',
+  422: 'the workflow has no workflow_dispatch trigger, or the ref does not exist',
+}
+
 async function dispatch(env, job) {
+  const name = `${job.repo}/${job.workflow}`
   const url = `https://api.github.com/repos/${OWNER}/${job.repo}/actions/workflows/${job.workflow}/dispatches`
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${env.GH_DISPATCH}`,
-      Accept: 'application/vnd.github+json',
-      'X-GitHub-Api-Version': '2022-11-28',
-      'User-Agent': 'job-scheduler',
-    },
-    body: JSON.stringify({ ref: 'main' }),
-  })
-  // 204 = started. Log the status only — never the token.
-  const detail = res.status === 204 ? '' : ` ${(await res.text()).slice(0, 200)}`
-  console.log(`${job.repo}/${job.workflow}: HTTP ${res.status}${detail}`)
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${env.GH_DISPATCH}`,
+        Accept: 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'User-Agent': 'job-scheduler',
+      },
+      body: JSON.stringify({ ref: 'main' }),
+    })
+    // 204 = started. Log the status only — never the token.
+    if (res.status === 204) {
+      console.log(`${name}: HTTP 204 started`)
+      return
+    }
+    const hint = HINTS[res.status] ? ` (${HINTS[res.status]})` : ''
+    console.error(`${name}: HTTP ${res.status}${hint} ${(await res.text()).slice(0, 200)}`)
+  } catch (err) {
+    console.error(`${name}: request failed: ${err}`)
+  }
 }
 
 export default {
@@ -65,6 +82,6 @@ export default {
     const { weekday, hhmm } = newYorkClock(new Date(event.scheduledTime))
     if (weekday === 'Sat' || weekday === 'Sun') return
     const due = PLAN.filter((job) => job.at === hhmm)
-    if (due.length) ctx.waitUntil(Promise.all(due.map((job) => dispatch(env, job))))
+    if (due.length) ctx.waitUntil(Promise.allSettled(due.map((job) => dispatch(env, job))))
   },
 }
