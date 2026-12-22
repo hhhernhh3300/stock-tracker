@@ -6,9 +6,21 @@
 # Each job's own GitHub `schedule:` stays as a late backup and skips itself when
 # the data is already fresh, so the two never double up.
 #
+# This Worker only runs once it is DEPLOYED: committing it does nothing. (It sat
+# undeployed from 17 Nov to 12 Dec 2026, so every job ran from GitHub's late cron.)
+# Deploy it either way:
+#   - Cloudflare Workers Builds (redeploys on every change): Workers & Pages →
+#     Create → Import a repository → hhhernhh3300/stock-tracker, Worker name
+#     "job-scheduler", root directory "scheduler", build watch path "scheduler/*".
+#   - Or by hand:  cd scheduler && npx wrangler deploy
+# Check: the dashboard shows job-scheduler with the */15 cron trigger, and the
+# workflows' run history shows "workflow_dispatch" runs at the times in src/index.js.
+#
 # One secret, set once:  npx wrangler secret put GH_DISPATCH
+#   (or dashboard: job-scheduler → Settings → Variables and Secrets → Secret)
 #   = a fine-grained GitHub token, repos stock-tracker + portfolio-private,
-#     permission "Actions: Read and write" only.
+#     permission "Actions: Read and write" only. When it expires, the Worker's
+#     logs show HTTP 401 and the jobs fall back to GitHub's late cron.
 # Until it is set, the Worker logs a note and does nothing.
 
 name = "job-scheduler"
