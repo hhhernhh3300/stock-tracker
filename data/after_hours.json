@@ -1,71 +1,261 @@
 {
-  "updated_at": "2026-12-21 12:30 UTC",
+  "updated_at": "2026-12-22 12:20 UTC",
   "universe_size": 179,
   "threshold_pct": 2.0,
   "surges": [
     {
-      "symbol": "VST",
-      "regular_close": 139.86,
-      "ext_price": 146.85,
-      "ah_pct": 5.0,
-      "name": "Vistra Corp."
+      "symbol": "GILD",
+      "regular_close": 155.66,
+      "ext_price": 161.42,
+      "ah_pct": 3.7,
+      "name": "Gilead Sciences, Inc."
     },
     {
-      "symbol": "GOOGL",
-      "regular_close": 282.49,
-      "ext_price": 293.08,
-      "ah_pct": 3.75,
-      "name": "Alphabet Inc."
+      "symbol": "MRK",
+      "regular_close": 136.08,
+      "ext_price": 138.89,
+      "ah_pct": 2.06,
+      "name": "Merck & Company, Inc."
+    }
+  ],
+  "drops": [
+    {
+      "symbol": "LRCX",
+      "regular_close": 191.13,
+      "ext_price": 179.01,
+      "ah_pct": -6.34,
+      "name": "Lam Research Corporation"
     },
     {
-      "symbol": "GOOG",
-      "regular_close": 278.61,
-      "ext_price": 288.88,
-      "ah_pct": 3.69,
-      "name": "Alphabet Inc."
+      "symbol": "MRVL",
+      "regular_close": 174.9,
+      "ext_price": 163.88,
+      "ah_pct": -6.3,
+      "name": "Marvell Technology, Inc."
     },
     {
-      "symbol": "ORCL",
-      "regular_close": 120.46,
-      "ext_price": 124.8,
-      "ah_pct": 3.6,
-      "name": "Oracle Corporation"
+      "symbol": "ARM",
+      "regular_close": 197.2,
+      "ext_price": 185.8,
+      "ah_pct": -5.78,
+      "name": "Arm Holdings plc"
     },
     {
-      "symbol": "UEC",
-      "regular_close": 5.7,
-      "ext_price": 5.89,
-      "ah_pct": 3.33,
-      "name": "Uranium Energy Corp."
+      "symbol": "AMD",
+      "regular_close": 504.94,
+      "ext_price": 477.0,
+      "ah_pct": -5.53,
+      "name": "Advanced Micro Devices, Inc."
+    },
+    {
+      "symbol": "AMAT",
+      "regular_close": 317.75,
+      "ext_price": 300.17,
+      "ah_pct": -5.53,
+      "name": "Applied Materials, Inc."
+    },
+    {
+      "symbol": "VRT",
+      "regular_close": 195.08,
+      "ext_price": 184.5,
+      "ah_pct": -5.42,
+      "name": "Vertiv Holdings, LLC"
+    },
+    {
+      "symbol": "CIEN",
+      "regular_close": 293.56,
+      "ext_price": 277.82,
+      "ah_pct": -5.36,
+      "name": "Ciena Corporation"
+    },
+    {
+      "symbol": "NVDA",
+      "regular_close": 141.44,
+      "ext_price": 133.98,
+      "ah_pct": -5.27,
+      "name": "NVIDIA Corporation"
+    },
+    {
+      "symbol": "KLAC",
+      "regular_close": 147.04,
+      "ext_price": 139.29,
+      "ah_pct": -5.27,
+      "name": "KLA Corporation"
+    },
+    {
+      "symbol": "DELL",
+      "regular_close": 355.68,
+      "ext_price": 337.16,
+      "ah_pct": -5.21,
+      "name": "Dell Technologies Inc."
+    },
+    {
+      "symbol": "STX",
+      "regular_close": 611.68,
+      "ext_price": 581.09,
+      "ah_pct": -5.0,
+      "name": "Seagate Technology Holdings PLC"
+    },
+    {
+      "symbol": "ASML",
+      "regular_close": 1408.56,
+      "ext_price": 1340.85,
+      "ah_pct": -4.81,
+      "name": "ASML Holding N.V. - New York Re"
+    },
+    {
+      "symbol": "SMH",
+      "regular_close": 465.93,
+      "ext_price": 444.16,
+      "ah_pct": -4.67,
+      "name": "VanEck Semiconductor ETF"
+    },
+    {
+      "symbol": "TSM",
+      "regular_close": 358.04,
+      "ext_price": 341.85,
+      "ah_pct": -4.52,
+      "name": "Taiwan Semiconductor Manufactur"
+    },
+    {
+      "symbol": "MU",
+      "regular_close": 800.0,
+      "ext_price": 766.13,
+      "ah_pct": -4.23,
+      "name": "Micron Technology, Inc."
+    },
+    {
+      "symbol": "GEV",
+      "regular_close": 822.17,
+      "ext_price": 788.05,
+      "ah_pct": -4.15,
+      "name": "GE Vernova Inc."
+    },
+    {
+      "symbol": "AVGO",
+      "regular_close": 399.79,
+      "ext_price": 383.57,
+      "ah_pct": -4.06,
+      "name": "Broadcom Inc."
+    },
+    {
+      "symbol": "INTC",
+      "regular_close": 59.2,
+      "ext_price": 57.0,
+      "ah_pct": -3.72,
+      "name": "Intel Corporation"
+    },
+    {
+      "symbol": "TXN",
+      "regular_close": 299.03,
+      "ext_price": 288.45,
+      "ah_pct": -3.54,
+      "name": "Texas Instruments Incorporated"
+    },
+    {
+      "symbol": "INOD",
+      "regular_close": 33.35,
+      "ext_price": 32.18,
+      "ah_pct": -3.51,
+      "name": "Innodata Inc."
+    },
+    {
+      "symbol": "RKLB",
+      "regular_close": 61.12,
+      "ext_price": 59.05,
+      "ah_pct": -3.38,
+      "name": "Rocket Lab Corporation"
+    },
+    {
+      "symbol": "ANET",
+      "regular_close": 230.67,
+      "ext_price": 223.0,
+      "ah_pct": -3.33,
+      "name": "Arista Networks, Inc."
+    },
+    {
+      "symbol": "CAT",
+      "regular_close": 581.44,
+      "ext_price": 563.41,
+      "ah_pct": -3.1,
+      "name": "Caterpillar, Inc."
+    },
+    {
+      "symbol": "QCOM",
+      "regular_close": 165.15,
+      "ext_price": 160.1,
+      "ah_pct": -3.06,
+      "name": "QUALCOMM Incorporated"
     },
     {
       "symbol": "TEM",
-      "regular_close": 67.71,
-      "ext_price": 69.81,
-      "ah_pct": 3.1,
+      "regular_close": 71.22,
+      "ext_price": 69.17,
+      "ah_pct": -2.88,
       "name": "Tempus AI, Inc."
     },
     {
-      "symbol": "META",
-      "regular_close": 712.46,
-      "ext_price": 729.7,
-      "ah_pct": 2.42,
-      "name": "Meta Platforms, Inc."
+      "symbol": "ASTS",
+      "regular_close": 32.83,
+      "ext_price": 32.01,
+      "ah_pct": -2.5,
+      "name": "AST SpaceMobile, Inc."
     },
     {
-      "symbol": "NOW",
-      "regular_close": 79.49,
-      "ext_price": 81.3,
-      "ah_pct": 2.28,
-      "name": "ServiceNow, Inc."
+      "symbol": "ORCL",
+      "regular_close": 120.98,
+      "ext_price": 118.0,
+      "ah_pct": -2.46,
+      "name": "Oracle Corporation"
     },
     {
-      "symbol": "ZS",
-      "regular_close": 284.45,
-      "ext_price": 290.5,
-      "ah_pct": 2.13,
-      "name": "Zscaler, Inc."
+      "symbol": "XLK",
+      "regular_close": 168.59,
+      "ext_price": 164.83,
+      "ah_pct": -2.23,
+      "name": "State Street Technology Select "
+    },
+    {
+      "symbol": "PLTR",
+      "regular_close": 207.04,
+      "ext_price": 202.6,
+      "ah_pct": -2.14,
+      "name": "Palantir Technologies Inc."
+    },
+    {
+      "symbol": "UEC",
+      "regular_close": 5.63,
+      "ext_price": 5.51,
+      "ah_pct": -2.13,
+      "name": "Uranium Energy Corp."
+    },
+    {
+      "symbol": "BLOK",
+      "regular_close": 44.54,
+      "ext_price": 43.61,
+      "ah_pct": -2.09,
+      "name": "Amplify Blockchain Technology E"
+    },
+    {
+      "symbol": "SNPS",
+      "regular_close": 472.57,
+      "ext_price": 463.0,
+      "ah_pct": -2.03,
+      "name": "Synopsys, Inc."
+    },
+    {
+      "symbol": "CDNS",
+      "regular_close": 322.41,
+      "ext_price": 315.94,
+      "ah_pct": -2.01,
+      "name": "Cadence Design Systems, Inc."
+    },
+    {
+      "symbol": "VST",
+      "regular_close": 148.9,
+      "ext_price": 145.9,
+      "ah_pct": -2.01,
+      "name": "Vistra Corp."
     }
-  ],
-  "drops": []
+  ]
 }
