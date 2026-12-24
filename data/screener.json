@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23 12:05 UTC",
-  "universe_size": 177,
-  "spy_3m_pct": -4.42,
+  "updated_at": "2026-12-24 12:14 UTC",
+  "universe_size": 176,
+  "spy_3m_pct": -4.47,
   "thresholds": {
     "near_high_pct": 2.0,
     "vol_surge_mult": 2.0,
@@ -16,28 +16,28 @@
   "tomorrow_setups": [
     {
       "symbol": "AVGO",
-      "price": 399.79,
-      "day_pct": 2.42,
-      "month_pct": 15.54,
-      "rs_vs_spy": 17.25,
-      "tech_score": 60.8,
+      "price": 399.65,
+      "day_pct": 2.75,
+      "month_pct": 27.69,
+      "rs_vs_spy": 17.96,
+      "tech_score": 64.2,
       "fund_score": 96.5,
-      "ah_boost": 36.4,
-      "setup_score": 70.9,
+      "ah_boost": 50.0,
+      "setup_score": 74.1,
       "signals": [
+        "1m-momentum",
         "near-52w-high",
         "strong-revenue-growth",
         "strong-earnings-growth",
         "high-margin",
         "reasonable-valuation",
-        "strong-balance-sheet",
-        "ah-drop"
+        "strong-balance-sheet"
       ],
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 41.77658,
-        "forward_pe": 12.624417,
+        "trailing_pe": 42.926956,
+        "forward_pe": 12.972048,
         "peg": 0.97,
         "rev_growth": 0.967,
         "eps_growth": 0.845,
@@ -47,28 +47,24 @@
         "debt_to_equity": 51.901,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 1860679761920.0
+        "market_cap": 1911916199936.0
       },
-      "after_hours": {
-        "ah_pct": -3.4,
-        "ext_price": 386.2,
-        "regular_close": 399.79,
-        "updated_at": "2026-12-23 11:56 UTC"
-      },
+      "after_hours": null,
       "name": "Broadcom Inc."
     },
     {
       "symbol": "CSCO",
-      "price": 131.5,
-      "day_pct": 0.4,
-      "month_pct": 38.86,
-      "rs_vs_spy": 28.46,
-      "tech_score": 65.3,
+      "price": 131.09,
+      "day_pct": 0.36,
+      "month_pct": 35.42,
+      "rs_vs_spy": 27.81,
+      "tech_score": 73.5,
       "fund_score": 75.9,
       "ah_boost": 50.0,
-      "setup_score": 67.5,
+      "setup_score": 72.0,
       "signals": [
         "1m-momentum",
+        "volume-surge",
         "rs-leader",
         "strong-revenue-growth",
         "strong-earnings-growth",
@@ -77,8 +73,8 @@
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 34.73936,
-        "forward_pe": 21.592402,
+        "trailing_pe": 34.86436,
+        "forward_pe": 21.670097,
         "peg": 5.05,
         "rev_growth": 0.244,
         "eps_growth": 0.583,
@@ -88,23 +84,24 @@
         "debt_to_equity": 60.965,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 514962554880.0
+        "market_cap": 516815519744.0
       },
       "after_hours": null,
       "name": "Cisco Systems, Inc."
     },
     {
       "symbol": "PLTR",
-      "price": 207.04,
-      "day_pct": 1.36,
-      "month_pct": 34.72,
-      "rs_vs_spy": 12.37,
-      "tech_score": 53.4,
+      "price": 207.83,
+      "day_pct": 1.01,
+      "month_pct": 30.42,
+      "rs_vs_spy": 14.05,
+      "tech_score": 62.3,
       "fund_score": 91.9,
       "ah_boost": 50.0,
-      "setup_score": 66.5,
+      "setup_score": 71.4,
       "signals": [
         "1m-momentum",
+        "volume-surge",
         "strong-revenue-growth",
         "strong-earnings-growth",
         "high-margin",
@@ -113,8 +110,8 @@
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 138.08725,
-        "forward_pe": 80.84797,
+        "trailing_pe": 139.48322,
+        "forward_pe": 81.66529,
         "peg": 1.4,
         "rev_growth": 0.959,
         "eps_growth": 1.444,
@@ -124,55 +121,21 @@
         "debt_to_equity": 1.986,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 495754117120.0
+        "market_cap": 500765884416.0
       },
       "after_hours": null,
       "name": "Palantir Technologies Inc."
     },
     {
-      "symbol": "IBM",
-      "price": 281.44,
-      "day_pct": 1.76,
-      "month_pct": 25.71,
-      "rs_vs_spy": 26.17,
-      "tech_score": 72.2,
-      "fund_score": 60.8,
-      "ah_boost": 50.0,
-      "setup_score": 66.0,
-      "signals": [
-        "1m-momentum",
-        "rs-leader",
-        "reasonable-valuation"
-      ],
-      "warnings": [],
-      "blend": "tech+fund+ah",
-      "fundamentals": {
-        "trailing_pe": 23.955631,
-        "forward_pe": 21.175356,
-        "peg": 0.95,
-        "rev_growth": 0.047,
-        "eps_growth": 0.25,
-        "profit_margin": 0.15989,
-        "operating_margin": 0.18383,
-        "roe": 0.34769002,
-        "debt_to_equity": 185.439,
-        "next_earnings": null,
-        "days_to_earnings": null,
-        "market_cap": 265352134656.0
-      },
-      "after_hours": null,
-      "name": "International Business Machines"
-    },
-    {
       "symbol": "CEG",
-      "price": 280.73,
-      "day_pct": 2.58,
-      "month_pct": 11.39,
-      "rs_vs_spy": 10.97,
-      "tech_score": 53.4,
+      "price": 281.66,
+      "day_pct": 0.66,
+      "month_pct": 11.89,
+      "rs_vs_spy": 11.62,
+      "tech_score": 63.2,
       "fund_score": 88.0,
       "ah_boost": 50.0,
-      "setup_score": 65.2,
+      "setup_score": 70.6,
       "signals": [
         "near-52w-high",
         "strong-revenue-growth",
@@ -182,8 +145,8 @@
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 22.492765,
-        "forward_pe": 20.911945,
+        "trailing_pe": 22.64148,
+        "forward_pe": 21.050209,
         "peg": 0.69,
         "rev_growth": 0.454,
         "eps_growth": 0.745,
@@ -193,33 +156,68 @@
         "debt_to_equity": 70.786,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 98383577088.0
+        "market_cap": 99034054656.0
       },
       "after_hours": null,
       "name": "Constellation Energy Corporatio"
     },
     {
-      "symbol": "ANET",
-      "price": 230.67,
-      "day_pct": 1.98,
-      "month_pct": 21.67,
-      "rs_vs_spy": 17.79,
-      "tech_score": 54.0,
-      "fund_score": 89.2,
-      "ah_boost": 41.1,
-      "setup_score": 65.0,
+      "symbol": "DIS",
+      "price": 134.94,
+      "day_pct": 2.11,
+      "month_pct": 13.07,
+      "rs_vs_spy": 32.58,
+      "tech_score": 64.2,
+      "fund_score": 82.5,
+      "ah_boost": 50.0,
+      "setup_score": 69.2,
       "signals": [
-        "1m-momentum",
-        "strong-revenue-growth",
+        "volume-surge",
+        "rs-leader",
         "strong-earnings-growth",
-        "high-margin",
-        "ah-drop"
+        "reasonable-valuation",
+        "strong-balance-sheet"
       ],
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 60.670242,
-        "forward_pe": 37.307957,
+        "trailing_pe": 24.490017,
+        "forward_pe": 15.693891,
+        "peg": 0.61,
+        "rev_growth": 0.155,
+        "eps_growth": 1.073,
+        "profit_margin": 0.09672,
+        "operating_margin": 0.16565001,
+        "roe": 0.09127,
+        "debt_to_equity": 40.34,
+        "next_earnings": null,
+        "days_to_earnings": null,
+        "market_cap": 230481526784.0
+      },
+      "after_hours": null,
+      "name": "Walt Disney Company (The)"
+    },
+    {
+      "symbol": "ANET",
+      "price": 231.83,
+      "day_pct": 2.44,
+      "month_pct": 30.02,
+      "rs_vs_spy": 16.71,
+      "tech_score": 54.4,
+      "fund_score": 89.2,
+      "ah_boost": 50.0,
+      "setup_score": 66.1,
+      "signals": [
+        "1m-momentum",
+        "strong-revenue-growth",
+        "strong-earnings-growth",
+        "high-margin"
+      ],
+      "warnings": [],
+      "blend": "tech+fund+ah",
+      "fundamentals": {
+        "trailing_pe": 62.152817,
+        "forward_pe": 38.219635,
         "peg": 1.43,
         "rev_growth": 0.585,
         "eps_growth": 0.821,
@@ -229,62 +227,21 @@
         "debt_to_equity": null,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 285907943424.0
+        "market_cap": 292894572544.0
       },
-      "after_hours": {
-        "ah_pct": -2.22,
-        "ext_price": 225.55,
-        "regular_close": 230.67,
-        "updated_at": "2026-12-23 11:56 UTC"
-      },
+      "after_hours": null,
       "name": "Arista Networks, Inc."
     },
     {
-      "symbol": "REGN",
-      "price": 1029.86,
-      "day_pct": -0.0,
-      "month_pct": 11.65,
-      "rs_vs_spy": 32.99,
-      "tech_score": 59.7,
-      "fund_score": 77.2,
-      "ah_boost": 50.0,
-      "setup_score": 64.9,
-      "signals": [
-        "rs-leader",
-        "strong-revenue-growth",
-        "strong-earnings-growth",
-        "high-margin",
-        "strong-balance-sheet"
-      ],
-      "warnings": [],
-      "blend": "tech+fund+ah",
-      "fundamentals": {
-        "trailing_pe": 22.815868,
-        "forward_pe": 14.162565,
-        "peg": 7.36,
-        "rev_growth": 0.363,
-        "eps_growth": 0.355,
-        "profit_margin": 0.28511998,
-        "operating_margin": 0.30383,
-        "roe": 0.14948,
-        "debt_to_equity": 8.081,
-        "next_earnings": null,
-        "days_to_earnings": null,
-        "market_cap": 106777837568.0
-      },
-      "after_hours": null,
-      "name": "Regeneron Pharmaceuticals, Inc."
-    },
-    {
       "symbol": "VST",
-      "price": 148.9,
-      "day_pct": 6.46,
-      "month_pct": 19.94,
-      "rs_vs_spy": 12.34,
-      "tech_score": 63.6,
+      "price": 147.92,
+      "day_pct": -0.2,
+      "month_pct": 19.6,
+      "rs_vs_spy": 11.47,
+      "tech_score": 67.2,
       "fund_score": 56.1,
       "ah_boost": 50.0,
-      "setup_score": 59.6,
+      "setup_score": 61.6,
       "signals": [
         "near-52w-high",
         "strong-revenue-growth",
@@ -293,8 +250,8 @@
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 20.111263,
-        "forward_pe": 15.071586,
+        "trailing_pe": 19.98919,
+        "forward_pe": 15.0410795,
         "peg": 1.85,
         "rev_growth": 0.277,
         "eps_growth": 0.846,
@@ -304,221 +261,252 @@
         "debt_to_equity": 336.81,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 50305081344.0
+        "market_cap": 50203262976.0
       },
       "after_hours": null,
       "name": "Vistra Corp."
     },
     {
-      "symbol": "ZS",
-      "price": 286.19,
-      "day_pct": 0.61,
-      "month_pct": 39.12,
-      "rs_vs_spy": 37.87,
-      "tech_score": 59.1,
-      "fund_score": 59.3,
+      "symbol": "RTX",
+      "price": 209.39,
+      "day_pct": 1.23,
+      "month_pct": 7.51,
+      "rs_vs_spy": 15.45,
+      "tech_score": 59.8,
+      "fund_score": 63.6,
       "ah_boost": 50.0,
-      "setup_score": 58.3,
+      "setup_score": 60.1,
       "signals": [
-        "1m-momentum",
-        "rs-leader",
-        "strong-revenue-growth"
+        "volume-surge",
+        "strong-earnings-growth",
+        "strong-balance-sheet"
       ],
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": null,
-        "forward_pe": 49.70396,
-        "peg": null,
-        "rev_growth": 0.205,
-        "eps_growth": null,
-        "profit_margin": -0.02248,
-        "operating_margin": -0.02893,
-        "roe": -0.03308,
-        "debt_to_equity": 66.734,
+        "trailing_pe": 33.183834,
+        "forward_pe": 25.867317,
+        "peg": 1.48,
+        "rev_growth": 0.111,
+        "eps_growth": 0.34,
+        "profit_margin": 0.08754,
+        "operating_margin": 0.13109,
+        "roe": 0.1285,
+        "debt_to_equity": 54.758,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 46405746688.0
+        "market_cap": 282559348736.0
       },
       "after_hours": null,
-      "name": "Zscaler, Inc."
+      "name": "RTX Corporation"
     },
     {
-      "symbol": "CHTR",
-      "price": 174.92,
-      "day_pct": -4.89,
-      "month_pct": 31.34,
-      "rs_vs_spy": 54.43,
-      "tech_score": 72.2,
-      "fund_score": 36.5,
+      "symbol": "IBM",
+      "price": 280.08,
+      "day_pct": -0.24,
+      "month_pct": 20.21,
+      "rs_vs_spy": 29.53,
+      "tech_score": 60.8,
+      "fund_score": 60.8,
       "ah_boost": 50.0,
-      "setup_score": 57.5,
+      "setup_score": 59.7,
       "signals": [
-        "1m-momentum",
-        "near-52w-high",
         "rs-leader",
         "reasonable-valuation"
       ],
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 16.512218,
-        "forward_pe": 3.851503,
-        "peg": 1.12,
-        "rev_growth": 0.091,
-        "eps_growth": null,
-        "profit_margin": 0.02498,
-        "operating_margin": 0.23389,
-        "roe": 0.07019,
-        "debt_to_equity": 368.638,
+        "trailing_pe": 23.89761,
+        "forward_pe": 21.124067,
+        "peg": 0.95,
+        "rev_growth": 0.047,
+        "eps_growth": 0.25,
+        "profit_margin": 0.15989,
+        "operating_margin": 0.18383,
+        "roe": 0.34769002,
+        "debt_to_equity": 185.439,
         "next_earnings": null,
         "days_to_earnings": null,
-        "market_cap": 31457566720.0
+        "market_cap": 264709423104.0
       },
       "after_hours": null,
-      "name": "Charter Communications, Inc."
+      "name": "International Business Machines"
+    },
+    {
+      "symbol": "GE",
+      "price": 356.07,
+      "day_pct": 2.35,
+      "month_pct": 10.84,
+      "rs_vs_spy": 13.5,
+      "tech_score": 56.4,
+      "fund_score": 66.3,
+      "ah_boost": 50.0,
+      "setup_score": 59.2,
+      "signals": [
+        "high-margin",
+        "reasonable-valuation"
+      ],
+      "warnings": [],
+      "blend": "tech+fund+ah",
+      "fundamentals": {
+        "trailing_pe": 41.645615,
+        "forward_pe": 38.10542,
+        "peg": 1.18,
+        "rev_growth": 0.159,
+        "eps_growth": 0.089,
+        "profit_margin": 0.17313999,
+        "operating_margin": 0.19681999,
+        "roe": 0.50165004,
+        "debt_to_equity": 115.989,
+        "next_earnings": null,
+        "days_to_earnings": null,
+        "market_cap": 367945646080.0
+      },
+      "after_hours": null,
+      "name": "GE Aerospace"
     }
   ],
   "long_term_picks": [
     {
       "symbol": "DIS",
-      "price": 130.73,
-      "lt_score": 87.4,
+      "price": 134.94,
+      "lt_score": 86.3,
       "fund_score": 82.5,
       "rev_growth": 0.155,
       "eps_growth": 1.073,
       "profit_margin": 0.09672,
-      "forward_pe": 15.37885,
+      "forward_pe": 15.693891,
       "peg": 0.61,
-      "rs_vs_spy": 31.76,
-      "three_month_pct": 27.34,
+      "rs_vs_spy": 32.58,
+      "three_month_pct": 28.11,
       "name": "Walt Disney Company (The)"
     },
     {
       "symbol": "REGN",
-      "price": 1029.86,
+      "price": 1043.34,
       "lt_score": 85.3,
       "fund_score": 77.2,
       "rev_growth": 0.363,
       "eps_growth": 0.355,
       "profit_margin": 0.28511998,
-      "forward_pe": 14.162565,
+      "forward_pe": 14.315553,
       "peg": 7.36,
-      "rs_vs_spy": 32.99,
-      "three_month_pct": 28.57,
+      "rs_vs_spy": 37.01,
+      "three_month_pct": 32.53,
       "name": "Regeneron Pharmaceuticals, Inc."
     },
     {
       "symbol": "CSCO",
-      "price": 131.5,
-      "lt_score": 81.4,
+      "price": 131.09,
+      "lt_score": 80.3,
       "fund_score": 75.9,
       "rev_growth": 0.244,
       "eps_growth": 0.583,
       "profit_margin": 0.22341,
-      "forward_pe": 21.592402,
+      "forward_pe": 21.670097,
       "peg": 5.05,
-      "rs_vs_spy": 28.46,
-      "three_month_pct": 24.03,
+      "rs_vs_spy": 27.81,
+      "three_month_pct": 23.33,
       "name": "Cisco Systems, Inc."
     },
     {
-      "symbol": "ABNB",
-      "price": 185.18,
-      "lt_score": 81.1,
-      "fund_score": 77.1,
-      "rev_growth": 0.189,
-      "eps_growth": 0.427,
-      "profit_margin": 0.23017,
-      "forward_pe": 29.119078,
-      "peg": 4.0,
-      "rs_vs_spy": 28.22,
-      "three_month_pct": 23.8,
-      "name": "Airbnb, Inc."
-    },
-    {
       "symbol": "AVGO",
-      "price": 399.79,
-      "lt_score": 75.3,
+      "price": 399.65,
+      "lt_score": 75.8,
       "fund_score": 96.5,
       "rev_growth": 0.967,
       "eps_growth": 0.845,
       "profit_margin": 0.42679,
-      "forward_pe": 12.624417,
+      "forward_pe": 12.972048,
       "peg": 0.97,
-      "rs_vs_spy": 17.25,
-      "three_month_pct": 12.83,
+      "rs_vs_spy": 17.96,
+      "three_month_pct": 13.49,
       "name": "Broadcom Inc."
     },
     {
       "symbol": "SPOT",
-      "price": 611.14,
-      "lt_score": 74.8,
+      "price": 612.74,
+      "lt_score": 72.5,
       "fund_score": 71.7,
       "rev_growth": 0.163,
       "eps_growth": -0.245,
       "profit_margin": 0.15726,
-      "forward_pe": 36.03194,
+      "forward_pe": 35.68369,
       "peg": 0.34,
-      "rs_vs_spy": 24.16,
-      "three_month_pct": 19.74,
+      "rs_vs_spy": 24.62,
+      "three_month_pct": 20.14,
       "name": "Spotify Technology S.A."
     },
     {
-      "symbol": "ANET",
-      "price": 230.67,
-      "lt_score": 72.0,
-      "fund_score": 89.2,
-      "rev_growth": 0.585,
-      "eps_growth": 0.821,
-      "profit_margin": 0.39966,
-      "forward_pe": 37.307957,
-      "peg": 1.43,
-      "rs_vs_spy": 17.79,
-      "three_month_pct": 13.37,
-      "name": "Arista Networks, Inc."
-    },
-    {
       "symbol": "IBM",
-      "price": 281.44,
-      "lt_score": 70.3,
+      "price": 280.08,
+      "lt_score": 72.3,
       "fund_score": 60.8,
       "rev_growth": 0.047,
       "eps_growth": 0.25,
       "profit_margin": 0.15989,
-      "forward_pe": 21.175356,
+      "forward_pe": 21.124067,
       "peg": 0.95,
-      "rs_vs_spy": 26.17,
-      "three_month_pct": 21.75,
+      "rs_vs_spy": 29.53,
+      "three_month_pct": 25.06,
       "name": "International Business Machines"
     },
     {
+      "symbol": "ABNB",
+      "price": 183.6,
+      "lt_score": 71.5,
+      "fund_score": 77.1,
+      "rev_growth": 0.189,
+      "eps_growth": 0.427,
+      "profit_margin": 0.23017,
+      "forward_pe": 28.959768,
+      "peg": 4.0,
+      "rs_vs_spy": 21.07,
+      "three_month_pct": 16.59,
+      "name": "Airbnb, Inc."
+    },
+    {
+      "symbol": "FTNT",
+      "price": 199.41,
+      "lt_score": 71.4,
+      "fund_score": 82.1,
+      "rev_growth": 0.205,
+      "eps_growth": 0.387,
+      "profit_margin": 0.28959998,
+      "forward_pe": 51.11216,
+      "peg": 1.78,
+      "rs_vs_spy": 19.43,
+      "three_month_pct": 14.96,
+      "name": "Fortinet, Inc."
+    },
+    {
       "symbol": "PANW",
-      "price": 493.26,
-      "lt_score": 69.1,
+      "price": 496.6,
+      "lt_score": 70.1,
       "fund_score": 53.7,
       "rev_growth": 0.392,
       "eps_growth": 0.213,
       "profit_margin": 0.03654,
-      "forward_pe": 100.01177,
+      "forward_pe": 100.76661,
       "peg": 16.52,
-      "rs_vs_spy": 29.84,
-      "three_month_pct": 25.42,
+      "rs_vs_spy": 36.99,
+      "three_month_pct": 32.52,
       "name": "Palo Alto Networks, Inc."
     },
     {
-      "symbol": "V",
-      "price": 432.7,
-      "lt_score": 68.8,
-      "fund_score": 59.9,
-      "rev_growth": 0.132,
-      "eps_growth": 0.219,
-      "profit_margin": 0.51203996,
-      "forward_pe": 25.580372,
-      "peg": 2.07,
-      "rs_vs_spy": 24.33,
-      "three_month_pct": 19.91,
-      "name": "Visa Inc."
+      "symbol": "ANET",
+      "price": 231.83,
+      "lt_score": 68.3,
+      "fund_score": 89.2,
+      "rev_growth": 0.585,
+      "eps_growth": 0.821,
+      "profit_margin": 0.39966,
+      "forward_pe": 38.219635,
+      "peg": 1.43,
+      "rs_vs_spy": 16.71,
+      "three_month_pct": 12.24,
+      "name": "Arista Networks, Inc."
     }
   ],
   "analyst_watchlist": [
@@ -526,373 +514,419 @@
       "symbol": "TLN",
       "firms": "Street",
       "thesis": "Nuclear/power; data-center deals",
-      "price": 422.12,
-      "month_pct": 18.6,
-      "rs_vs_spy": 44.97,
+      "price": 437.54,
+      "month_pct": 19.93,
+      "rs_vs_spy": 48.2,
       "name": "Talen Energy Corporation"
     },
     {
       "symbol": "PANW",
       "firms": "Morgan Stanley",
       "thesis": "Cybersecurity + CyberArk deal",
-      "price": 493.26,
-      "month_pct": 36.36,
-      "rs_vs_spy": 29.84,
+      "price": 496.6,
+      "month_pct": 40.51,
+      "rs_vs_spy": 36.99,
       "name": "Palo Alto Networks, Inc."
     },
     {
       "symbol": "AMT",
       "firms": "UBS",
       "thesis": "Towers + data centers",
-      "price": 199.07,
-      "month_pct": 9.89,
-      "rs_vs_spy": 22.25,
+      "price": 201.18,
+      "month_pct": 12.2,
+      "rs_vs_spy": 24.78,
       "name": "American Tower Corporation (REI"
     },
     {
       "symbol": "LLY",
       "firms": "UBS/CFRA",
       "thesis": "GLP-1 / longevity leader",
-      "price": 1314.47,
-      "month_pct": -2.71,
-      "rs_vs_spy": 18.76,
+      "price": 1329.23,
+      "month_pct": -2.59,
+      "rs_vs_spy": 16.93,
       "name": "Eli Lilly and Company"
     },
     {
       "symbol": "ANET",
       "firms": "UBS",
       "thesis": "AI data-center networking",
-      "price": 230.67,
-      "month_pct": 21.67,
-      "rs_vs_spy": 17.79,
+      "price": 231.83,
+      "month_pct": 30.02,
+      "rs_vs_spy": 16.71,
       "name": "Arista Networks, Inc."
     },
     {
       "symbol": "LNT",
       "firms": "UBS",
       "thesis": "Utility w/ data-center contracts",
-      "price": 69.59,
-      "month_pct": -2.54,
-      "rs_vs_spy": 14.52,
+      "price": 70.4,
+      "month_pct": -2.88,
+      "rs_vs_spy": 16.01,
       "name": "Alliant Energy Corporation"
     },
     {
       "symbol": "PLTR",
       "firms": "Street/Seeking Alpha",
       "thesis": "AI data analytics; ~70% rev growth",
-      "price": 207.04,
-      "month_pct": 34.72,
-      "rs_vs_spy": 12.37,
+      "price": 207.83,
+      "month_pct": 30.42,
+      "rs_vs_spy": 14.05,
       "name": "Palantir Technologies Inc."
-    },
-    {
-      "symbol": "VST",
-      "firms": "Street",
-      "thesis": "Independent power producer; AI demand",
-      "price": 148.9,
-      "month_pct": 19.94,
-      "rs_vs_spy": 12.34,
-      "name": "Vistra Corp."
     },
     {
       "symbol": "CEG",
       "firms": "UBS/BlackRock",
       "thesis": "Nuclear power for AI data centers",
-      "price": 280.73,
-      "month_pct": 11.39,
-      "rs_vs_spy": 10.97,
+      "price": 281.66,
+      "month_pct": 11.89,
+      "rs_vs_spy": 11.62,
       "name": "Constellation Energy Corporatio"
+    },
+    {
+      "symbol": "VST",
+      "firms": "Street",
+      "thesis": "Independent power producer; AI demand",
+      "price": 147.92,
+      "month_pct": 19.6,
+      "rs_vs_spy": 11.47,
+      "name": "Vistra Corp."
     },
     {
       "symbol": "SSNC",
       "firms": "UBS",
       "thesis": "Financial software; efficiency",
-      "price": 81.28,
-      "month_pct": 9.31,
-      "rs_vs_spy": 6.77,
+      "price": 80.92,
+      "month_pct": 5.55,
+      "rs_vs_spy": 7.81,
       "name": "SS&C Technologies Holdings, Inc"
-    },
-    {
-      "symbol": "AFRM",
-      "firms": "Morgan Stanley",
-      "thesis": "Fintech / BNPL; AI use",
-      "price": 67.78,
-      "month_pct": 19.1,
-      "rs_vs_spy": 3.97,
-      "name": "Affirm Holdings, Inc."
     },
     {
       "symbol": "BWXT",
       "firms": "Street",
       "thesis": "Small modular reactors / nuclear",
-      "price": 138.12,
-      "month_pct": 17.99,
-      "rs_vs_spy": 2.04,
+      "price": 141.3,
+      "month_pct": 21.99,
+      "rs_vs_spy": 6.75,
       "name": "BWX Technologies, Inc."
     },
     {
       "symbol": "CRWD",
       "firms": "Morgan Stanley",
       "thesis": "Cybersecurity platform",
-      "price": 256.12,
-      "month_pct": 5.2,
-      "rs_vs_spy": 1.99,
+      "price": 257.07,
+      "month_pct": 23.02,
+      "rs_vs_spy": 6.43,
       "name": "CrowdStrike Holdings, Inc."
-    },
-    {
-      "symbol": "JCI",
-      "firms": "UBS",
-      "thesis": "Building efficiency / data-center HVAC",
-      "price": 141.57,
-      "month_pct": 4.39,
-      "rs_vs_spy": 1.73,
-      "name": "Johnson Controls International "
     },
     {
       "symbol": "META",
       "firms": "Morgan Stanley",
       "thesis": "AI-driven ad platform",
-      "price": 722.49,
-      "month_pct": 21.27,
-      "rs_vs_spy": 1.59,
+      "price": 730.22,
+      "month_pct": 22.29,
+      "rs_vs_spy": 1.7,
       "name": "Meta Platforms, Inc."
     },
     {
-      "symbol": "UNH",
-      "firms": "UBS/Morgan Stanley",
-      "thesis": "Healthcare; margin recovery",
-      "price": 348.73,
-      "month_pct": 6.2,
-      "rs_vs_spy": -1.05,
-      "name": "UnitedHealth Group Incorporated"
+      "symbol": "AFRM",
+      "firms": "Morgan Stanley",
+      "thesis": "Fintech / BNPL; AI use",
+      "price": 68.99,
+      "month_pct": 18.11,
+      "rs_vs_spy": 0.94,
+      "name": "Affirm Holdings, Inc."
+    },
+    {
+      "symbol": "JCI",
+      "firms": "UBS",
+      "thesis": "Building efficiency / data-center HVAC",
+      "price": 142.66,
+      "month_pct": 3.65,
+      "rs_vs_spy": -0.28,
+      "name": "Johnson Controls International "
     },
     {
       "symbol": "NXT",
       "firms": "UBS",
       "thesis": "Solar trackers (Nextracker)",
-      "price": 76.63,
-      "month_pct": 0.9,
-      "rs_vs_spy": -1.91,
+      "price": 75.22,
+      "month_pct": 6.58,
+      "rs_vs_spy": -2.49,
       "name": "Nextpower Inc."
+    },
+    {
+      "symbol": "UNH",
+      "firms": "UBS/Morgan Stanley",
+      "thesis": "Healthcare; margin recovery",
+      "price": 346.31,
+      "month_pct": 3.71,
+      "rs_vs_spy": -2.97,
+      "name": "UnitedHealth Group Incorporated"
     },
     {
       "symbol": "GEV",
       "firms": "BlackRock",
       "thesis": "Grid + nuclear equipment (GE Vernova)",
-      "price": 822.17,
-      "month_pct": 8.71,
-      "rs_vs_spy": -9.15,
+      "price": 814.77,
+      "month_pct": 7.67,
+      "rs_vs_spy": -10.39,
       "name": "GE Vernova Inc."
     },
     {
       "symbol": "CIEN",
       "firms": "Seeking Alpha",
       "thesis": "Optical networking for AI data centers",
-      "price": 293.56,
-      "month_pct": 11.78,
-      "rs_vs_spy": -13.1,
+      "price": 274.38,
+      "month_pct": 3.65,
+      "rs_vs_spy": -18.65,
       "name": "Ciena Corporation"
     },
     {
       "symbol": "VRT",
       "firms": "Street",
       "thesis": "Data-center power & cooling",
-      "price": 195.08,
-      "month_pct": 5.51,
-      "rs_vs_spy": -17.12,
+      "price": 186.97,
+      "month_pct": 0.39,
+      "rs_vs_spy": -21.67,
       "name": "Vertiv Holdings, LLC"
     },
     {
       "symbol": "MU",
       "firms": "Goldman/UBS",
       "thesis": "Memory/HBM; AI supercycle",
-      "price": 800.0,
-      "month_pct": 15.87,
-      "rs_vs_spy": -20.93,
+      "price": 771.03,
+      "month_pct": 8.95,
+      "rs_vs_spy": -24.27,
       "name": "Micron Technology, Inc."
     },
     {
       "symbol": "STX",
       "firms": "Morgan Stanley",
       "thesis": "Storage for AI data",
-      "price": 611.68,
-      "month_pct": 17.32,
-      "rs_vs_spy": -29.32,
+      "price": 606.11,
+      "month_pct": 16.69,
+      "rs_vs_spy": -29.33,
       "name": "Seagate Technology Holdings PLC"
     },
     {
       "symbol": "NVDA",
       "firms": "Morgan Stanley",
       "thesis": "Core AI compute",
-      "price": 141.44,
-      "month_pct": -2.96,
-      "rs_vs_spy": -32.76,
+      "price": 140.81,
+      "month_pct": -14.55,
+      "rs_vs_spy": -32.86,
       "name": "NVIDIA Corporation"
     }
   ],
   "sector_week": {
     "leader": {
-      "sector": "Technology",
-      "etf": "XLK",
-      "week_pct": 10.22
+      "sector": "Energy",
+      "etf": "XLE",
+      "week_pct": 8.32
     },
     "ranked": [
       {
-        "sector": "Technology",
-        "etf": "XLK",
-        "week_pct": 10.22
+        "sector": "Energy",
+        "etf": "XLE",
+        "week_pct": 8.32
       },
       {
         "sector": "Communication Svcs",
         "etf": "XLC",
-        "week_pct": 6.21
+        "week_pct": 7.54
       },
       {
-        "sector": "Energy",
-        "etf": "XLE",
-        "week_pct": 4.59
+        "sector": "Technology",
+        "etf": "XLK",
+        "week_pct": 6.72
       },
       {
         "sector": "Industrials",
         "etf": "XLI",
-        "week_pct": 3.18
+        "week_pct": 5.62
       },
       {
         "sector": "Financials",
         "etf": "XLF",
-        "week_pct": 2.8
-      },
-      {
-        "sector": "Utilities",
-        "etf": "XLU",
-        "week_pct": 2.47
+        "week_pct": 4.83
       },
       {
         "sector": "Consumer Discretionary",
         "etf": "XLY",
-        "week_pct": 2.06
+        "week_pct": 4.71
       },
       {
-        "sector": "Real Estate",
-        "etf": "XLRE",
-        "week_pct": 1.9
+        "sector": "Utilities",
+        "etf": "XLU",
+        "week_pct": 4.16
       },
       {
         "sector": "Materials",
         "etf": "XLB",
-        "week_pct": 0.31
+        "week_pct": 3.71
+      },
+      {
+        "sector": "Real Estate",
+        "etf": "XLRE",
+        "week_pct": 3.0
       },
       {
         "sector": "Health Care",
         "etf": "XLV",
-        "week_pct": 0.21
+        "week_pct": 2.35
       },
       {
         "sector": "Consumer Staples",
         "etf": "XLP",
-        "week_pct": -1.02
+        "week_pct": 1.76
       }
     ]
   },
   "industry_week": {
     "leader": {
-      "sector": "Semiconductors",
-      "etf": "SMH",
-      "week_pct": 12.6
+      "sector": "Cybersecurity",
+      "etf": "CIBR",
+      "week_pct": 8.94
     },
     "ranked": [
       {
-        "sector": "Semiconductors",
-        "etf": "SMH",
-        "week_pct": 12.6
-      },
-      {
         "sector": "Cybersecurity",
         "etf": "CIBR",
-        "week_pct": 12.37
-      },
-      {
-        "sector": "Cloud",
-        "etf": "SKYY",
-        "week_pct": 11.02
-      },
-      {
-        "sector": "Software",
-        "etf": "IGV",
-        "week_pct": 8.97
-      },
-      {
-        "sector": "Internet",
-        "etf": "FDN",
-        "week_pct": 8.39
-      },
-      {
-        "sector": "AI & Robotics",
-        "etf": "BOTZ",
-        "week_pct": 7.55
+        "week_pct": 8.94
       },
       {
         "sector": "Space",
         "etf": "ARKX",
-        "week_pct": 7.42
+        "week_pct": 7.61
       },
       {
         "sector": "Blockchain",
         "etf": "BLOK",
-        "week_pct": 6.94
-      },
-      {
-        "sector": "Uranium / Nuclear",
-        "etf": "URA",
-        "week_pct": 5.36
-      },
-      {
-        "sector": "Solar",
-        "etf": "TAN",
-        "week_pct": 4.82
+        "week_pct": 7.44
       },
       {
         "sector": "Aerospace & Defense",
         "etf": "ITA",
-        "week_pct": 2.78
+        "week_pct": 7.4
       },
       {
-        "sector": "Gold Miners",
-        "etf": "GDX",
-        "week_pct": 1.81
+        "sector": "Cloud",
+        "etf": "SKYY",
+        "week_pct": 7.37
       },
       {
-        "sector": "Biotech",
-        "etf": "XBI",
-        "week_pct": 1.43
+        "sector": "Internet",
+        "etf": "FDN",
+        "week_pct": 6.84
+      },
+      {
+        "sector": "Uranium / Nuclear",
+        "etf": "URA",
+        "week_pct": 6.56
+      },
+      {
+        "sector": "Software",
+        "etf": "IGV",
+        "week_pct": 5.8
+      },
+      {
+        "sector": "AI & Robotics",
+        "etf": "BOTZ",
+        "week_pct": 5.1
       },
       {
         "sector": "Transports",
         "etf": "IYT",
-        "week_pct": 0.54
+        "week_pct": 4.97
+      },
+      {
+        "sector": "Semiconductors",
+        "etf": "SMH",
+        "week_pct": 4.76
+      },
+      {
+        "sector": "Solar",
+        "etf": "TAN",
+        "week_pct": 3.13
+      },
+      {
+        "sector": "Gold Miners",
+        "etf": "GDX",
+        "week_pct": 2.93
       },
       {
         "sector": "Regional Banks",
         "etf": "KRE",
-        "week_pct": -0.61
+        "week_pct": 1.56
+      },
+      {
+        "sector": "Biotech",
+        "etf": "XBI",
+        "week_pct": 0.41
       },
       {
         "sector": "Homebuilders",
         "etf": "XHB",
-        "week_pct": -3.18
+        "week_pct": 0.18
       }
     ]
   },
   "top_picks": [
     {
+      "symbol": "CHTR",
+      "price": 179.18,
+      "day_pct": 1.99,
+      "month_pct": 40.07,
+      "rs_vs_spy": 63.17,
+      "from_high_pct": -27.81,
+      "vol_ratio": 0.43,
+      "score": 74.5,
+      "signals": [
+        "1m-momentum",
+        "near-52w-high",
+        "rs-leader"
+      ],
+      "name": "Charter Communications, Inc."
+    },
+    {
+      "symbol": "CSCO",
+      "price": 131.09,
+      "day_pct": 0.36,
+      "month_pct": 35.42,
+      "rs_vs_spy": 27.81,
+      "from_high_pct": -0.31,
+      "vol_ratio": 1.41,
+      "score": 73.5,
+      "signals": [
+        "1m-momentum",
+        "volume-surge",
+        "rs-leader"
+      ],
+      "name": "Cisco Systems, Inc."
+    },
+    {
+      "symbol": "CMCSA",
+      "price": 27.1,
+      "day_pct": 0.63,
+      "month_pct": 9.63,
+      "rs_vs_spy": 30.09,
+      "from_high_pct": -13.11,
+      "vol_ratio": 0.61,
+      "score": 71.6,
+      "signals": [
+        "rs-leader"
+      ],
+      "name": "Comcast Corporation"
+    },
+    {
       "symbol": "TLN",
-      "price": 422.12,
-      "day_pct": 3.17,
-      "month_pct": 18.6,
-      "rs_vs_spy": 44.97,
-      "from_high_pct": -3.65,
+      "price": 437.54,
+      "day_pct": 3.81,
+      "month_pct": 19.93,
+      "rs_vs_spy": 48.2,
+      "from_high_pct": -0.13,
       "vol_ratio": 0.96,
-      "score": 74.4,
+      "score": 70.6,
       "signals": [
         "volume-surge",
         "rs-leader"
@@ -900,409 +934,393 @@
       "name": "Talen Energy Corporation"
     },
     {
-      "symbol": "IBM",
-      "price": 281.44,
-      "day_pct": 1.76,
-      "month_pct": 25.71,
-      "rs_vs_spy": 26.17,
-      "from_high_pct": -13.31,
-      "vol_ratio": 0.72,
-      "score": 72.2,
-      "signals": [
-        "1m-momentum",
-        "rs-leader"
-      ],
-      "name": "International Business Machines"
-    },
-    {
-      "symbol": "SNPS",
-      "price": 472.57,
-      "day_pct": -1.73,
-      "month_pct": 9.67,
-      "rs_vs_spy": 18.83,
-      "from_high_pct": -11.6,
-      "vol_ratio": 1.37,
-      "score": 72.2,
-      "signals": [
-        "volume-surge"
-      ],
-      "name": "Synopsys, Inc."
-    },
-    {
-      "symbol": "CHTR",
-      "price": 174.92,
-      "day_pct": -4.89,
-      "month_pct": 31.34,
-      "rs_vs_spy": 54.43,
-      "from_high_pct": -29.52,
-      "vol_ratio": 0.44,
-      "score": 72.2,
-      "signals": [
-        "1m-momentum",
-        "near-52w-high",
-        "rs-leader"
-      ],
-      "name": "Charter Communications, Inc."
-    },
-    {
-      "symbol": "CSCO",
-      "price": 131.5,
-      "day_pct": 0.4,
-      "month_pct": 38.86,
-      "rs_vs_spy": 28.46,
-      "from_high_pct": 0.0,
-      "vol_ratio": 0.9,
-      "score": 65.3,
-      "signals": [
-        "1m-momentum",
-        "rs-leader"
-      ],
-      "name": "Cisco Systems, Inc."
-    },
-    {
       "symbol": "VST",
-      "price": 148.9,
-      "day_pct": 6.46,
-      "month_pct": 19.94,
-      "rs_vs_spy": 12.34,
-      "from_high_pct": -17.0,
-      "vol_ratio": 0.77,
-      "score": 63.6,
+      "price": 147.92,
+      "day_pct": -0.2,
+      "month_pct": 19.6,
+      "rs_vs_spy": 11.47,
+      "from_high_pct": -17.41,
+      "vol_ratio": 0.65,
+      "score": 67.2,
       "signals": [
         "near-52w-high"
       ],
       "name": "Vistra Corp."
     },
     {
-      "symbol": "CDNS",
-      "price": 322.41,
-      "day_pct": -0.59,
-      "month_pct": 5.75,
-      "rs_vs_spy": 8.73,
-      "from_high_pct": -22.57,
-      "vol_ratio": 1.62,
-      "score": 61.9,
+      "symbol": "BWXT",
+      "price": 141.3,
+      "day_pct": 2.73,
+      "month_pct": 21.99,
+      "rs_vs_spy": 6.75,
+      "from_high_pct": -40.43,
+      "vol_ratio": 0.78,
+      "score": 67.2,
+      "signals": [
+        "1m-momentum",
+        "near-52w-high",
+        "volume-surge"
+      ],
+      "name": "BWX Technologies, Inc."
+    },
+    {
+      "symbol": "ISRG",
+      "price": 436.0,
+      "day_pct": 0.99,
+      "month_pct": 4.75,
+      "rs_vs_spy": 12.08,
+      "from_high_pct": -26.46,
+      "vol_ratio": 0.91,
+      "score": 65.2,
       "signals": [
         "near-52w-high",
         "volume-surge"
       ],
-      "name": "Cadence Design Systems, Inc."
-    },
-    {
-      "symbol": "MCD",
-      "price": 281.54,
-      "day_pct": -0.38,
-      "month_pct": 4.1,
-      "rs_vs_spy": 23.38,
-      "from_high_pct": -15.25,
-      "vol_ratio": 0.97,
-      "score": 61.9,
-      "signals": [
-        "volume-surge"
-      ],
-      "name": "McDonald's Corporation"
+      "name": "Intuitive Surgical, Inc."
     },
     {
       "symbol": "AVGO",
-      "price": 399.79,
-      "day_pct": 2.42,
-      "month_pct": 15.54,
-      "rs_vs_spy": 17.25,
-      "from_high_pct": -16.55,
-      "vol_ratio": 0.67,
-      "score": 60.8,
+      "price": 399.65,
+      "day_pct": 2.75,
+      "month_pct": 27.69,
+      "rs_vs_spy": 17.96,
+      "from_high_pct": -16.57,
+      "vol_ratio": 0.51,
+      "score": 64.2,
       "signals": [
+        "1m-momentum",
         "near-52w-high"
       ],
       "name": "Broadcom Inc."
     },
     {
-      "symbol": "CMCSA",
-      "price": 26.23,
-      "day_pct": -1.47,
-      "month_pct": 5.51,
-      "rs_vs_spy": 22.55,
-      "from_high_pct": -15.9,
-      "vol_ratio": 0.74,
-      "score": 60.8,
-      "signals": [],
-      "name": "Comcast Corporation"
+      "symbol": "DIS",
+      "price": 134.94,
+      "day_pct": 2.11,
+      "month_pct": 13.07,
+      "rs_vs_spy": 32.58,
+      "from_high_pct": 0.0,
+      "vol_ratio": 0.82,
+      "score": 64.2,
+      "signals": [
+        "volume-surge",
+        "rs-leader"
+      ],
+      "name": "Walt Disney Company (The)"
+    },
+    {
+      "symbol": "CEG",
+      "price": 281.66,
+      "day_pct": 0.66,
+      "month_pct": 11.89,
+      "rs_vs_spy": 11.62,
+      "from_high_pct": -22.64,
+      "vol_ratio": 0.57,
+      "score": 63.2,
+      "signals": [
+        "near-52w-high"
+      ],
+      "name": "Constellation Energy Corporatio"
     }
   ],
   "breakouts": [
     {
-      "symbol": "CSCO",
-      "price": 131.5,
-      "day_pct": 0.4,
-      "from_high_pct": 0.0,
-      "month_pct": 38.86,
-      "name": "Cisco Systems, Inc."
-    },
-    {
       "symbol": "PANW",
-      "price": 493.26,
-      "day_pct": 1.19,
+      "price": 496.6,
+      "day_pct": 0.75,
       "from_high_pct": 0.0,
-      "month_pct": 36.36,
+      "month_pct": 40.51,
       "name": "Palo Alto Networks, Inc."
     },
     {
       "symbol": "FTNT",
-      "price": 195.13,
-      "day_pct": 2.8,
+      "price": 199.41,
+      "day_pct": 1.36,
       "from_high_pct": 0.0,
-      "month_pct": 48.43,
+      "month_pct": 52.11,
       "name": "Fortinet, Inc."
     },
     {
-      "symbol": "NET",
-      "price": 398.0,
-      "day_pct": 6.18,
+      "symbol": "DIS",
+      "price": 134.94,
+      "day_pct": 2.11,
       "from_high_pct": 0.0,
-      "month_pct": 31.06,
-      "name": "Cloudflare, Inc."
+      "month_pct": 13.07,
+      "name": "Walt Disney Company (The)"
     },
     {
-      "symbol": "TMO",
-      "price": 721.57,
-      "day_pct": 1.29,
+      "symbol": "VZ",
+      "price": 50.86,
+      "day_pct": 0.89,
       "from_high_pct": 0.0,
-      "month_pct": 4.84,
-      "name": "Thermo Fisher Scientific Inc"
+      "month_pct": 9.49,
+      "name": "Verizon Communications Inc."
+    },
+    {
+      "symbol": "V",
+      "price": 440.76,
+      "day_pct": 0.46,
+      "from_high_pct": 0.0,
+      "month_pct": 7.66,
+      "name": "Visa Inc."
     },
     {
       "symbol": "ANET",
-      "price": 230.67,
-      "day_pct": 1.98,
+      "price": 231.83,
+      "day_pct": 2.44,
       "from_high_pct": 0.0,
-      "month_pct": 21.67,
+      "month_pct": 30.02,
       "name": "Arista Networks, Inc."
     },
     {
       "symbol": "AMT",
-      "price": 199.07,
-      "day_pct": 0.41,
+      "price": 201.18,
+      "day_pct": 0.26,
       "from_high_pct": 0.0,
-      "month_pct": 9.89,
+      "month_pct": 12.2,
       "name": "American Tower Corporation (REI"
     },
     {
-      "symbol": "DHR",
-      "price": 238.5,
-      "day_pct": 2.29,
-      "from_high_pct": -0.88,
-      "month_pct": 4.81,
-      "name": "Danaher Corporation"
+      "symbol": "TLN",
+      "price": 437.54,
+      "day_pct": 3.81,
+      "from_high_pct": -0.13,
+      "month_pct": 19.93,
+      "name": "Talen Energy Corporation"
+    },
+    {
+      "symbol": "TMO",
+      "price": 719.78,
+      "day_pct": 0.24,
+      "from_high_pct": -0.25,
+      "month_pct": 4.68,
+      "name": "Thermo Fisher Scientific Inc"
+    },
+    {
+      "symbol": "CSCO",
+      "price": 131.09,
+      "day_pct": 0.36,
+      "from_high_pct": -0.31,
+      "month_pct": 35.42,
+      "name": "Cisco Systems, Inc."
     },
     {
       "symbol": "PLTR",
-      "price": 207.04,
-      "day_pct": 1.36,
-      "from_high_pct": -0.96,
-      "month_pct": 34.72,
+      "price": 207.83,
+      "day_pct": 1.01,
+      "from_high_pct": -0.58,
+      "month_pct": 30.42,
       "name": "Palantir Technologies Inc."
     },
     {
-      "symbol": "VZ",
-      "price": 50.18,
-      "day_pct": 0.14,
-      "from_high_pct": -0.96,
-      "month_pct": 9.71,
-      "name": "Verizon Communications Inc."
+      "symbol": "MA",
+      "price": 673.37,
+      "day_pct": 0.52,
+      "from_high_pct": -0.6,
+      "month_pct": 5.96,
+      "name": "Mastercard Incorporated"
     },
     {
-      "symbol": "DIS",
-      "price": 130.73,
-      "day_pct": 1.25,
-      "from_high_pct": -1.07,
-      "month_pct": 9.56,
-      "name": "Walt Disney Company (The)"
+      "symbol": "NET",
+      "price": 395.37,
+      "day_pct": 1.74,
+      "from_high_pct": -0.66,
+      "month_pct": 35.81,
+      "name": "Cloudflare, Inc."
     },
     {
-      "symbol": "V",
-      "price": 432.7,
-      "day_pct": 1.05,
-      "from_high_pct": -1.6,
-      "month_pct": 7.57,
-      "name": "Visa Inc."
+      "symbol": "DHR",
+      "price": 236.64,
+      "day_pct": -0.16,
+      "from_high_pct": -1.48,
+      "month_pct": 5.04,
+      "name": "Danaher Corporation"
+    },
+    {
+      "symbol": "REGN",
+      "price": 1043.34,
+      "day_pct": 1.08,
+      "from_high_pct": -1.62,
+      "month_pct": 10.73,
+      "name": "Regeneron Pharmaceuticals, Inc."
     }
   ],
   "volume_surges": [],
   "top_relative_strength": [
     {
       "symbol": "CHTR",
-      "price": 174.92,
-      "three_month_pct": 50.0,
-      "rs_vs_spy": 54.43,
+      "price": 179.18,
+      "three_month_pct": 58.69,
+      "rs_vs_spy": 63.17,
       "name": "Charter Communications, Inc."
     },
     {
-      "symbol": "TLN",
-      "price": 422.12,
-      "three_month_pct": 40.55,
-      "rs_vs_spy": 44.97,
-      "name": "Talen Energy Corporation"
-    },
-    {
       "symbol": "ZS",
-      "price": 286.19,
-      "three_month_pct": 33.45,
-      "rs_vs_spy": 37.87,
+      "price": 287.24,
+      "three_month_pct": 48.79,
+      "rs_vs_spy": 53.27,
       "name": "Zscaler, Inc."
     },
     {
+      "symbol": "TLN",
+      "price": 437.54,
+      "three_month_pct": 43.73,
+      "rs_vs_spy": 48.2,
+      "name": "Talen Energy Corporation"
+    },
+    {
       "symbol": "REGN",
-      "price": 1029.86,
-      "three_month_pct": 28.57,
-      "rs_vs_spy": 32.99,
+      "price": 1043.34,
+      "three_month_pct": 32.53,
+      "rs_vs_spy": 37.01,
       "name": "Regeneron Pharmaceuticals, Inc."
     },
     {
-      "symbol": "DIS",
-      "price": 130.73,
-      "three_month_pct": 27.34,
-      "rs_vs_spy": 31.76,
-      "name": "Walt Disney Company (The)"
-    },
-    {
       "symbol": "PANW",
-      "price": 493.26,
-      "three_month_pct": 25.42,
-      "rs_vs_spy": 29.84,
+      "price": 496.6,
+      "three_month_pct": 32.52,
+      "rs_vs_spy": 36.99,
       "name": "Palo Alto Networks, Inc."
     },
     {
-      "symbol": "CSCO",
-      "price": 131.5,
-      "three_month_pct": 24.03,
-      "rs_vs_spy": 28.46,
-      "name": "Cisco Systems, Inc."
+      "symbol": "DIS",
+      "price": 134.94,
+      "three_month_pct": 28.11,
+      "rs_vs_spy": 32.58,
+      "name": "Walt Disney Company (The)"
     },
     {
-      "symbol": "ABNB",
-      "price": 185.18,
-      "three_month_pct": 23.8,
-      "rs_vs_spy": 28.22,
-      "name": "Airbnb, Inc."
+      "symbol": "CMCSA",
+      "price": 27.1,
+      "three_month_pct": 25.61,
+      "rs_vs_spy": 30.09,
+      "name": "Comcast Corporation"
     },
     {
       "symbol": "IBM",
-      "price": 281.44,
-      "three_month_pct": 21.75,
-      "rs_vs_spy": 26.17,
+      "price": 280.08,
+      "three_month_pct": 25.06,
+      "rs_vs_spy": 29.53,
       "name": "International Business Machines"
     },
     {
-      "symbol": "V",
-      "price": 432.7,
-      "three_month_pct": 19.91,
-      "rs_vs_spy": 24.33,
-      "name": "Visa Inc."
-    },
-    {
-      "symbol": "SPOT",
-      "price": 611.14,
-      "three_month_pct": 19.74,
-      "rs_vs_spy": 24.16,
-      "name": "Spotify Technology S.A."
+      "symbol": "CSCO",
+      "price": 131.09,
+      "three_month_pct": 23.33,
+      "rs_vs_spy": 27.81,
+      "name": "Cisco Systems, Inc."
     },
     {
       "symbol": "UPS",
-      "price": 112.34,
-      "three_month_pct": 18.98,
-      "rs_vs_spy": 23.4,
+      "price": 113.98,
+      "three_month_pct": 23.1,
+      "rs_vs_spy": 27.58,
       "name": "United Parcel Service, Inc."
     },
     {
       "symbol": "MCD",
-      "price": 281.54,
-      "three_month_pct": 18.96,
-      "rs_vs_spy": 23.38,
+      "price": 284.84,
+      "three_month_pct": 21.28,
+      "rs_vs_spy": 25.76,
       "name": "McDonald's Corporation"
     },
     {
-      "symbol": "CMCSA",
-      "price": 26.23,
-      "three_month_pct": 18.13,
-      "rs_vs_spy": 22.55,
-      "name": "Comcast Corporation"
-    },
-    {
-      "symbol": "MA",
-      "price": 658.99,
-      "three_month_pct": 17.87,
-      "rs_vs_spy": 22.29,
-      "name": "Mastercard Incorporated"
-    },
-    {
       "symbol": "AMT",
-      "price": 199.07,
-      "three_month_pct": 17.83,
-      "rs_vs_spy": 22.25,
+      "price": 201.18,
+      "three_month_pct": 20.31,
+      "rs_vs_spy": 24.78,
       "name": "American Tower Corporation (REI"
     },
     {
-      "symbol": "COST",
-      "price": 1030.56,
-      "three_month_pct": 17.28,
-      "rs_vs_spy": 21.71,
-      "name": "Costco Wholesale Corporation"
+      "symbol": "V",
+      "price": 440.76,
+      "three_month_pct": 20.2,
+      "rs_vs_spy": 24.67,
+      "name": "Visa Inc."
     },
     {
       "symbol": "LMT",
-      "price": 609.81,
-      "three_month_pct": 16.91,
-      "rs_vs_spy": 21.34,
+      "price": 620.56,
+      "three_month_pct": 20.15,
+      "rs_vs_spy": 24.62,
       "name": "Lockheed Martin Corporation"
     },
     {
-      "symbol": "AMGN",
-      "price": 470.13,
-      "three_month_pct": 16.44,
-      "rs_vs_spy": 20.86,
-      "name": "Amgen Inc."
+      "symbol": "SPOT",
+      "price": 612.74,
+      "three_month_pct": 20.14,
+      "rs_vs_spy": 24.62,
+      "name": "Spotify Technology S.A."
     },
     {
-      "symbol": "DG",
-      "price": 138.99,
-      "three_month_pct": 15.82,
-      "rs_vs_spy": 20.24,
-      "name": "Dollar General Corporation"
+      "symbol": "MA",
+      "price": 673.37,
+      "three_month_pct": 18.8,
+      "rs_vs_spy": 23.28,
+      "name": "Mastercard Incorporated"
     },
     {
-      "symbol": "SNPS",
-      "price": 472.57,
-      "three_month_pct": 14.41,
-      "rs_vs_spy": 18.83,
-      "name": "Synopsys, Inc."
+      "symbol": "COST",
+      "price": 1046.57,
+      "three_month_pct": 16.77,
+      "rs_vs_spy": 21.25,
+      "name": "Costco Wholesale Corporation"
     },
     {
-      "symbol": "LLY",
-      "price": 1314.47,
-      "three_month_pct": 14.34,
-      "rs_vs_spy": 18.76,
-      "name": "Eli Lilly and Company"
-    },
-    {
-      "symbol": "MAR",
-      "price": 401.12,
-      "three_month_pct": 14.26,
-      "rs_vs_spy": 18.68,
-      "name": "Marriott International"
+      "symbol": "ABNB",
+      "price": 183.6,
+      "three_month_pct": 16.59,
+      "rs_vs_spy": 21.07,
+      "name": "Airbnb, Inc."
     },
     {
       "symbol": "LOW",
-      "price": 215.68,
-      "three_month_pct": 13.42,
-      "rs_vs_spy": 17.84,
+      "price": 218.14,
+      "three_month_pct": 15.98,
+      "rs_vs_spy": 20.45,
       "name": "Lowe's Companies, Inc."
     },
     {
-      "symbol": "ANET",
-      "price": 230.67,
-      "three_month_pct": 13.37,
-      "rs_vs_spy": 17.79,
-      "name": "Arista Networks, Inc."
+      "symbol": "FTNT",
+      "price": 199.41,
+      "three_month_pct": 14.96,
+      "rs_vs_spy": 19.43,
+      "name": "Fortinet, Inc."
+    },
+    {
+      "symbol": "AMGN",
+      "price": 473.88,
+      "three_month_pct": 14.96,
+      "rs_vs_spy": 19.43,
+      "name": "Amgen Inc."
+    },
+    {
+      "symbol": "WMT",
+      "price": 123.35,
+      "three_month_pct": 14.46,
+      "rs_vs_spy": 18.94,
+      "name": "Walmart Inc."
+    },
+    {
+      "symbol": "HD",
+      "price": 331.41,
+      "three_month_pct": 13.78,
+      "rs_vs_spy": 18.25,
+      "name": "Home Depot, Inc. (The)"
+    },
+    {
+      "symbol": "MAR",
+      "price": 399.05,
+      "three_month_pct": 13.55,
+      "rs_vs_spy": 18.03,
+      "name": "Marriott International"
+    },
+    {
+      "symbol": "AVGO",
+      "price": 399.65,
+      "three_month_pct": 13.49,
+      "rs_vs_spy": 17.96,
+      "name": "Broadcom Inc."
     }
   ]
 }
