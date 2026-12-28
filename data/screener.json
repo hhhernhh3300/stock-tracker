@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:00 UTC",
+  "updated_at": "2026-12-28 14:00 UTC",
   "universe_size": 177,
   "spy_3m_pct": -3.0,
   "thresholds": {
@@ -59,9 +59,9 @@
       "month_pct": 39.14,
       "rs_vs_spy": 17.45,
       "tech_score": 69.3,
-      "fund_score": 89.2,
+      "fund_score": 88.8,
       "ah_boost": 50.0,
-      "setup_score": 74.3,
+      "setup_score": 74.2,
       "signals": [
         "1m-momentum",
         "volume-surge",
@@ -74,7 +74,7 @@
       "fundamentals": {
         "trailing_pe": 62.879353,
         "forward_pe": 38.66641,
-        "peg": 1.43,
+        "peg": 1.45,
         "rev_growth": 0.585,
         "eps_growth": 0.821,
         "profit_margin": 0.39966,
@@ -132,7 +132,7 @@
       "month_pct": 29.15,
       "rs_vs_spy": 14.03,
       "tech_score": 62.3,
-      "fund_score": 91.9,
+      "fund_score": 91.7,
       "ah_boost": 50.0,
       "setup_score": 71.4,
       "signals": [
@@ -148,7 +148,7 @@
       "fundamentals": {
         "trailing_pe": 139.7047,
         "forward_pe": 81.79497,
-        "peg": 1.4,
+        "peg": 1.41,
         "rev_growth": 0.959,
         "eps_growth": 1.444,
         "profit_margin": 0.50343,
@@ -169,9 +169,9 @@
       "month_pct": 52.56,
       "rs_vs_spy": 17.64,
       "tech_score": 63.2,
-      "fund_score": 82.1,
+      "fund_score": 80.7,
       "ah_boost": 50.0,
-      "setup_score": 68.5,
+      "setup_score": 68.0,
       "signals": [
         "1m-momentum",
         "strong-revenue-growth",
@@ -184,7 +184,7 @@
       "fundamentals": {
         "trailing_pe": 66.05882,
         "forward_pe": 51.8119,
-        "peg": 1.78,
+        "peg": 1.85,
         "rev_growth": 0.205,
         "eps_growth": 0.387,
         "profit_margin": 0.28959998,
@@ -197,40 +197,6 @@
       },
       "after_hours": null,
       "name": "Fortinet, Inc."
-    },
-    {
-      "symbol": "GE",
-      "price": 360.12,
-      "day_pct": 1.14,
-      "month_pct": 13.23,
-      "rs_vs_spy": 16.33,
-      "tech_score": 64.9,
-      "fund_score": 66.3,
-      "ah_boost": 50.0,
-      "setup_score": 63.9,
-      "signals": [
-        "volume-surge",
-        "high-margin",
-        "reasonable-valuation"
-      ],
-      "warnings": [],
-      "blend": "tech+fund+ah",
-      "fundamentals": {
-        "trailing_pe": 41.15657,
-        "forward_pe": 38.538837,
-        "peg": 1.18,
-        "rev_growth": 0.159,
-        "eps_growth": 0.089,
-        "profit_margin": 0.17313999,
-        "operating_margin": 0.19681999,
-        "roe": 0.50165004,
-        "debt_to_equity": 115.989,
-        "next_earnings": null,
-        "days_to_earnings": null,
-        "market_cap": 372130709504.0
-      },
-      "after_hours": null,
-      "name": "GE Aerospace"
     },
     {
       "symbol": "REGN",
@@ -254,7 +220,7 @@
       "fundamentals": {
         "trailing_pe": 23.198717,
         "forward_pe": 14.400211,
-        "peg": 7.36,
+        "peg": 7.5,
         "rev_growth": 0.363,
         "eps_growth": 0.355,
         "profit_margin": 0.28511998,
@@ -269,15 +235,49 @@
       "name": "Regeneron Pharmaceuticals, Inc."
     },
     {
+      "symbol": "GE",
+      "price": 360.12,
+      "day_pct": 1.14,
+      "month_pct": 13.23,
+      "rs_vs_spy": 16.33,
+      "tech_score": 64.9,
+      "fund_score": 65.5,
+      "ah_boost": 50.0,
+      "setup_score": 63.6,
+      "signals": [
+        "volume-surge",
+        "high-margin",
+        "reasonable-valuation"
+      ],
+      "warnings": [],
+      "blend": "tech+fund+ah",
+      "fundamentals": {
+        "trailing_pe": 41.15657,
+        "forward_pe": 38.538837,
+        "peg": 1.22,
+        "rev_growth": 0.159,
+        "eps_growth": 0.089,
+        "profit_margin": 0.17313999,
+        "operating_margin": 0.19681999,
+        "roe": 0.50165004,
+        "debt_to_equity": 115.989,
+        "next_earnings": null,
+        "days_to_earnings": null,
+        "market_cap": 372130709504.0
+      },
+      "after_hours": null,
+      "name": "GE Aerospace"
+    },
+    {
       "symbol": "RTX",
       "price": 211.38,
       "day_pct": 0.95,
       "month_pct": 8.22,
       "rs_vs_spy": 16.07,
       "tech_score": 66.2,
-      "fund_score": 63.6,
+      "fund_score": 62.6,
       "ah_boost": 50.0,
-      "setup_score": 63.7,
+      "setup_score": 63.3,
       "signals": [
         "volume-surge",
         "strong-earnings-growth",
@@ -286,9 +286,9 @@
       "warnings": [],
       "blend": "tech+fund+ah",
       "fundamentals": {
-        "trailing_pe": 33.49921,
-        "forward_pe": 26.113155,
-        "peg": 1.48,
+        "trailing_pe": 34.37073,
+        "forward_pe": 26.152088,
+        "peg": 1.53,
         "rev_growth": 0.111,
         "eps_growth": 0.34,
         "profit_margin": 0.08754,
@@ -309,9 +309,9 @@
       "month_pct": 35.77,
       "rs_vs_spy": 68.59,
       "tech_score": 82.5,
-      "fund_score": 36.5,
+      "fund_score": 35.0,
       "ah_boost": 50.0,
-      "setup_score": 63.2,
+      "setup_score": 62.6,
       "signals": [
         "1m-momentum",
         "near-52w-high",
@@ -323,7 +323,7 @@
       "fundamentals": {
         "trailing_pe": 17.337406,
         "forward_pe": 4.0439796,
-        "peg": 1.12,
+        "peg": 1.18,
         "rev_growth": 0.091,
         "eps_growth": null,
         "profit_margin": 0.02498,
@@ -359,7 +359,7 @@
       "fundamentals": {
         "trailing_pe": 35.43351,
         "forward_pe": 22.023853,
-        "peg": 5.05,
+        "peg": 5.12,
         "rev_growth": 0.244,
         "eps_growth": 0.583,
         "profit_margin": 0.22341,
@@ -384,7 +384,7 @@
       "eps_growth": 1.073,
       "profit_margin": 0.09672,
       "forward_pe": 15.848574,
-      "peg": 0.61,
+      "peg": 0.63,
       "rs_vs_spy": 33.06,
       "three_month_pct": 30.06,
       "name": "Walt Disney Company (The)"
@@ -398,7 +398,7 @@
       "eps_growth": 0.355,
       "profit_margin": 0.28511998,
       "forward_pe": 14.400211,
-      "peg": 7.36,
+      "peg": 7.5,
       "rs_vs_spy": 42.66,
       "three_month_pct": 39.66,
       "name": "Regeneron Pharmaceuticals, Inc."
@@ -412,7 +412,7 @@
       "eps_growth": 0.583,
       "profit_margin": 0.22341,
       "forward_pe": 22.023853,
-      "peg": 5.05,
+      "peg": 5.12,
       "rs_vs_spy": 28.3,
       "three_month_pct": 25.3,
       "name": "Cisco Systems, Inc."
@@ -454,7 +454,7 @@
       "eps_growth": 0.25,
       "profit_margin": 0.15989,
       "forward_pe": 21.459694,
-      "peg": 0.95,
+      "peg": 0.96,
       "rs_vs_spy": 32.83,
       "three_month_pct": 29.83,
       "name": "International Business Machines"
@@ -468,7 +468,7 @@
       "eps_growth": 0.427,
       "profit_margin": 0.23017,
       "forward_pe": 29.120655,
-      "peg": 4.0,
+      "peg": 3.99,
       "rs_vs_spy": 21.29,
       "three_month_pct": 18.29,
       "name": "Airbnb, Inc."
@@ -476,13 +476,13 @@
     {
       "symbol": "ANET",
       "price": 234.54,
-      "lt_score": 72.5,
-      "fund_score": 89.2,
+      "lt_score": 72.2,
+      "fund_score": 88.8,
       "rev_growth": 0.585,
       "eps_growth": 0.821,
       "profit_margin": 0.39966,
       "forward_pe": 38.66641,
-      "peg": 1.43,
+      "peg": 1.45,
       "rs_vs_spy": 17.45,
       "three_month_pct": 14.45,
       "name": "Arista Networks, Inc."
@@ -490,13 +490,13 @@
     {
       "symbol": "FTNT",
       "price": 202.14,
-      "lt_score": 70.3,
-      "fund_score": 82.1,
+      "lt_score": 69.5,
+      "fund_score": 80.7,
       "rev_growth": 0.205,
       "eps_growth": 0.387,
       "profit_margin": 0.28959998,
       "forward_pe": 51.8119,
-      "peg": 1.78,
+      "peg": 1.85,
       "rs_vs_spy": 17.64,
       "three_month_pct": 14.64,
       "name": "Fortinet, Inc."
@@ -510,7 +510,7 @@
       "eps_growth": 0.213,
       "profit_margin": 0.03654,
       "forward_pe": 101.649284,
-      "peg": 16.52,
+      "peg": 16.78,
       "rs_vs_spy": 30.76,
       "three_month_pct": 27.76,
       "name": "Palo Alto Networks, Inc."
