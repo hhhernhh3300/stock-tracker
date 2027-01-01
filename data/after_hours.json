@@ -1,64 +1,15 @@
 {
-  "updated_at": "2026-12-31 12:49 UTC",
+  "updated_at": "2027-01-01 13:20 UTC",
   "universe_size": 179,
   "threshold_pct": 2.0,
-  "surges": [
+  "surges": [],
+  "drops": [
     {
-      "symbol": "FCX",
-      "regular_close": 50.03,
-      "ext_price": 55.33,
-      "ah_pct": 10.59,
-      "name": "Freeport-McMoRan, Inc."
-    },
-    {
-      "symbol": "EOG",
-      "regular_close": 149.46,
-      "ext_price": 156.23,
-      "ah_pct": 4.53,
-      "name": "EOG Resources, Inc."
-    },
-    {
-      "symbol": "COIN",
-      "regular_close": 93.3,
-      "ext_price": 96.92,
-      "ah_pct": 3.88,
-      "name": "Coinbase Global, Inc."
-    },
-    {
-      "symbol": "COP",
-      "regular_close": 138.39,
-      "ext_price": 141.51,
-      "ah_pct": 2.25,
-      "name": "ConocoPhillips"
-    },
-    {
-      "symbol": "BTDR",
-      "regular_close": 3.17,
-      "ext_price": 3.24,
-      "ah_pct": 2.21,
-      "name": "Bitdeer Technologies Group"
-    },
-    {
-      "symbol": "OXY",
-      "regular_close": 52.84,
-      "ext_price": 53.99,
-      "ah_pct": 2.18,
-      "name": "Occidental Petroleum Corporatio"
-    },
-    {
-      "symbol": "PSX",
-      "regular_close": 260.14,
-      "ext_price": 265.53,
-      "ah_pct": 2.07,
-      "name": "Phillips 66"
-    },
-    {
-      "symbol": "XOM",
-      "regular_close": 161.81,
-      "ext_price": 165.09,
-      "ah_pct": 2.03,
-      "name": "ExxonMobil Holdings Corporation"
+      "symbol": "BLOK",
+      "regular_close": 43.12,
+      "ext_price": 41.56,
+      "ah_pct": -3.61,
+      "name": "Amplify Blockchain Technology E"
     }
-  ],
-  "drops": []
+  ]
 }
